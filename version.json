@@ -1,16 +1,16 @@
 {
-    "version":  "1.1.72",
-    "time":  "2026-12-02 00:53",
-    "notes":  "新增GitHub更新通道（jsDelivr镜像，零鉴权）+ 一键镜像脚本",
-    "base":  "1.1.71",
+    "version":  "1.1.73",
+    "time":  "2026-12-02 01:47",
+    "notes":  "修复12个官方模板全是同一个：打包清单漏掉模板三件套+兜底不再盲选第一个模板",
+    "base":  "1.1.72",
     "patch":  {
-                  "file":  "patch_1.1.71_to_1.1.72.zip",
-                  "sha256":  "48c5765a6f116dd933d51126967cfc4d680758a29e96b2f8e028c47394647327",
-                  "size":  53547
+                  "file":  "patch_1.1.72_to_1.1.73.zip",
+                  "sha256":  "e9125a110f206ecd2ca35fac42c1522c9b32f6920d0923d245e9f98fa9b4e3c7",
+                  "size":  188915
               },
     "full":  {
-                 "file":  "full_1.1.72.zip",
-                 "sha256":  "65803a69ba36f506e455a94825dcec47315edcd0166c4a15e1cd545a592c6fcb",
-                 "size":  451923
+                 "file":  "full_1.1.73.zip",
+                 "sha256":  "57662e74675ecad9593fffc7337088f5f5c598c293583a51312ec11c84cc9d92",
+                 "size":  468993
              }
 }
