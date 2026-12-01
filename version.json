@@ -1,16 +1,16 @@
 {
-    "version":  "1.1.71",
-    "time":  "2026-12-02 00:39",
-    "notes":  "检查更新弹窗显示当前用的是哪个源域名，换号一眼可见",
-    "base":  "1.1.70",
+    "version":  "1.1.72",
+    "time":  "2026-12-02 00:53",
+    "notes":  "新增GitHub更新通道（jsDelivr镜像，零鉴权）+ 一键镜像脚本",
+    "base":  "1.1.71",
     "patch":  {
-                  "file":  "patch_1.1.70_to_1.1.71.zip",
-                  "sha256":  "b0a58a54dc2b83efde78b80380c0553740d79ba3aedb14908047b5eb43809eee",
-                  "size":  184444
+                  "file":  "patch_1.1.71_to_1.1.72.zip",
+                  "sha256":  "48c5765a6f116dd933d51126967cfc4d680758a29e96b2f8e028c47394647327",
+                  "size":  53547
               },
     "full":  {
-                 "file":  "full_1.1.71.zip",
-                 "sha256":  "a7209889ff84929774388c3e5fe53c97bffa224bc7d03389992346b109090099",
-                 "size":  449585
+                 "file":  "full_1.1.72.zip",
+                 "sha256":  "65803a69ba36f506e455a94825dcec47315edcd0166c4a15e1cd545a592c6fcb",
+                 "size":  451923
              }
 }
