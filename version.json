@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.13",
-    "time":  "2026-12-10 13:35",
-    "notes":  "v1.9.13 爆款涨粉分镜格式：一拍一句话(时间+景别镜头运动+人物动作+话语)，删除_fatten补肥，补段补拍口径统一，主链路与quick链路格式一致",
+    "version":  "1.9.14",
+    "time":  "2026-12-10 15:46",
+    "notes":  "v1.9.14 场景图入口：KEY配置中心新增场景图面板(/crack/scene)，传场景图则参考图第一张=场景图，豆包出片与角色图严格分序不混淆",
     "base":  "none",
-    "mirror":  "henju-upd4.app.workbuddy.host VZIWPLDRKF",
+    "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.13.zip",
-                 "sha256":  "80b43cdc69a5f2882c339a017f86650ac4a0029bed00422859115f2d4b4f09dc",
-                 "size":  958091
+                 "file":  "full_1.9.14.zip",
+                 "sha256":  "f5fdb57fbf0da617f53d8615bd351a4b79c4d657bd00fc2f8fca261080fc8cf8",
+                 "size":  958447
              },
     "models":  null,
     "cdn":  ""
