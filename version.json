@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.16",
-    "time":  "2026-12-10 16:13",
-    "notes":  "v1.9.16 场景图常驻入口：官方界面右下角新增橙色「📷 场景图」按钮，一眼可见直达面板，不用翻菜单",
+    "version":  "1.9.17",
+    "time":  "2026-12-10 16:22",
+    "notes":  "v1.9.17 场景图卡片：直接嵌在分镜页「① 参考图」正下方，挨着人物图上传，传图/删除/清空一站式；撤掉右下角悬浮按钮",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.16.zip",
-                 "sha256":  "b4bb396d4b939c8767b9199f18a3be118f90baa15445761c2df17ce34285c275",
-                 "size":  963002
+                 "file":  "full_1.9.17.zip",
+                 "sha256":  "92ef03572d2f9c36a58829839e372b93ce25bb3e1c769a2797ea984ea51305c0",
+                 "size":  965060
              },
     "models":  null,
     "cdn":  ""
