@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.18",
-    "time":  "2026-12-10 16:46",
-    "notes":  "v1.9.18 场景图入口改版：改成与「＋添加图片」同款小方块，直接排在参考图格子里，去掉大长条卡片",
+    "version":  "1.9.19",
+    "time":  "2026-12-10 16:58",
+    "notes":  "v1.9.19 修复场景图贴片不显示：本地服务全部响应加 Cache-Control no-store（webview 之前缓存旧注入脚本），贴片目标加兜底",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.18.zip",
-                 "sha256":  "6eb935cec78eee0fd7f973baa51597941d75bff78469af9011eda81d359e85ea",
-                 "size":  964748
+                 "file":  "full_1.9.19.zip",
+                 "sha256":  "eddacab7c6d67e145873428713c7a95c22e08ec0beec723935fbd7dbd1d12cea",
+                 "size":  964995
              },
     "models":  null,
     "cdn":  ""
