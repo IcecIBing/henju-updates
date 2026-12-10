@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.17",
-    "time":  "2026-12-10 16:22",
-    "notes":  "v1.9.17 场景图卡片：直接嵌在分镜页「① 参考图」正下方，挨着人物图上传，传图/删除/清空一站式；撤掉右下角悬浮按钮",
+    "version":  "1.9.18",
+    "time":  "2026-12-10 16:46",
+    "notes":  "v1.9.18 场景图入口改版：改成与「＋添加图片」同款小方块，直接排在参考图格子里，去掉大长条卡片",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.17.zip",
-                 "sha256":  "92ef03572d2f9c36a58829839e372b93ce25bb3e1c769a2797ea984ea51305c0",
-                 "size":  965060
+                 "file":  "full_1.9.18.zip",
+                 "sha256":  "6eb935cec78eee0fd7f973baa51597941d75bff78469af9011eda81d359e85ea",
+                 "size":  964748
              },
     "models":  null,
     "cdn":  ""
