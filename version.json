@@ -1,16 +1,15 @@
 {
-    "version":  "1.1.75",
-    "time":  "2026-12-02 03:14",
-    "notes":  "dlib 128维人脸特征接入：防重脸启用（同人0.27-0.39/不同人0.49+阈值0.45），模型首次使用自动下载",
-    "base":  "1.1.74",
-    "patch":  {
-                  "file":  "patch_1.1.74_to_1.1.75.zip",
-                  "sha256":  "050bcb11f70bfaf51903d65ec922ee0deb34cbb35c8277cc65415ce22e427e3e",
-                  "size":  44688
-              },
+    "version":  "1.9.13",
+    "time":  "2026-12-10 13:35",
+    "notes":  "v1.9.13 爆款涨粉分镜格式：一拍一句话(时间+景别镜头运动+人物动作+话语)，删除_fatten补肥，补段补拍口径统一，主链路与quick链路格式一致",
+    "base":  "none",
+    "mirror":  "henju-upd4.app.workbuddy.host VZIWPLDRKF",
+    "patch":  null,
     "full":  {
-                 "file":  "full_1.1.75.zip",
-                 "sha256":  "59665009b468c32829c9bc21cac57974acadeac8e134d693a20933b407cd79c7",
-                 "size":  475089
-             }
+                 "file":  "full_1.9.13.zip",
+                 "sha256":  "80b43cdc69a5f2882c339a017f86650ac4a0029bed00422859115f2d4b4f09dc",
+                 "size":  958091
+             },
+    "models":  null,
+    "cdn":  ""
 }
