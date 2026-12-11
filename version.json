@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.21",
-    "time":  "2026-12-11 11:24",
-    "notes":  "v1.9.21 场景图入口三重加固：crack_cast.js 加载 URL 带 mtime 版本号破旧缓存；参考图区三路选择器+MutationObserver 实时重挂；找不到参考图区时右下角保底显示（tooltip 带版本号可诊断）",
+    "version":  "1.9.22",
+    "time":  "2026-12-11 15:50",
+    "notes":  "v1.9.22 KEY 输入加固：粘贴带引号/空白的 KEY 统一清洗（读配置兜底+保存清洗+面板剥引号）；修复 deepseek.keys 残留空串导致面板显示已绑定但获取列表 401 的问题；获取列表失败提示明确区分「未绑 KEY」和「KEY 被拒」",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.21.zip",
-                 "sha256":  "8e8cf7a68814af2d3d38ebafe0c16b6c1c1a599431a3cd82d4f5621bc4083c2e",
-                 "size":  966358
+                 "file":  "full_1.9.22.zip",
+                 "sha256":  "2b349a424289520d16d60c33dca4881399c7fcd422735f529e796c9cb2987a2f",
+                 "size":  967171
              },
     "models":  null,
     "cdn":  ""
