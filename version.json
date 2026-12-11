@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.23",
-    "time":  "2026-12-11 16:51",
-    "notes":  "v1.9.23 修复爆款视频复刻桌面链路：task=clone_plan 无服务端分支掉通用兜底导致客户端自凑「4段×4秒段段一样」——归一进 plan 分镜机（_quick 契约），单段秒数按贴原片公式重算兜底（客户端乱发也纠回），story 从 analyze 产出的分镜文本兜出；selftest 新增归一回归测试（78 项全绿）",
+    "version":  "1.9.24",
+    "time":  "2026-12-11 17:45",
+    "notes":  "v1.9.24 爆款复刻内容质量修复：clone_analyze 新分支（拆解原片不再掉通用兜底，参考图喂视觉模型逐字读产品名/纠正 ASR 同音错字「黄精→黄金」）；clone_plan 走带货专用分镜提示词（卖点导向标题、全片无角色人名只写出镜人、禁「开场：」剧本标签、台词全是成分价格促销、段落跟原片口播顺序）；参考图识别结果标记复用免二次看图；selftest 新增带货通道守卫（79 项全绿）",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.23.zip",
-                 "sha256":  "1f76e3821830d1318424a138b76581d86e4d102fae3f638e7e98273e8cb5721e",
-                 "size":  968843
+                 "file":  "full_1.9.24.zip",
+                 "sha256":  "7916c62cf59f0686c38f61997f607e242e4488ae75bb4f29d5d1a91c15d92532",
+                 "size":  974880
              },
     "models":  null,
     "cdn":  ""
