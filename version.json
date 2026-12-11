@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.22",
-    "time":  "2026-12-11 15:50",
-    "notes":  "v1.9.22 KEY 输入加固：粘贴带引号/空白的 KEY 统一清洗（读配置兜底+保存清洗+面板剥引号）；修复 deepseek.keys 残留空串导致面板显示已绑定但获取列表 401 的问题；获取列表失败提示明确区分「未绑 KEY」和「KEY 被拒」",
+    "version":  "1.9.23",
+    "time":  "2026-12-11 16:51",
+    "notes":  "v1.9.23 修复爆款视频复刻桌面链路：task=clone_plan 无服务端分支掉通用兜底导致客户端自凑「4段×4秒段段一样」——归一进 plan 分镜机（_quick 契约），单段秒数按贴原片公式重算兜底（客户端乱发也纠回），story 从 analyze 产出的分镜文本兜出；selftest 新增归一回归测试（78 项全绿）",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.22.zip",
-                 "sha256":  "2b349a424289520d16d60c33dca4881399c7fcd422735f529e796c9cb2987a2f",
-                 "size":  967171
+                 "file":  "full_1.9.23.zip",
+                 "sha256":  "1f76e3821830d1318424a138b76581d86e4d102fae3f638e7e98273e8cb5721e",
+                 "size":  968843
              },
     "models":  null,
     "cdn":  ""
