@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.19",
-    "time":  "2026-12-10 16:58",
-    "notes":  "v1.9.19 修复场景图贴片不显示：本地服务全部响应加 Cache-Control no-store（webview 之前缓存旧注入脚本），贴片目标加兜底",
+    "version":  "1.9.21",
+    "time":  "2026-12-11 11:24",
+    "notes":  "v1.9.21 场景图入口三重加固：crack_cast.js 加载 URL 带 mtime 版本号破旧缓存；参考图区三路选择器+MutationObserver 实时重挂；找不到参考图区时右下角保底显示（tooltip 带版本号可诊断）",
     "base":  "none",
     "mirror":  "henju-upd5.app.workbuddy.host HU5VHWRBPD",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.19.zip",
-                 "sha256":  "eddacab7c6d67e145873428713c7a95c22e08ec0beec723935fbd7dbd1d12cea",
-                 "size":  964995
+                 "file":  "full_1.9.21.zip",
+                 "sha256":  "8e8cf7a68814af2d3d38ebafe0c16b6c1c1a599431a3cd82d4f5621bc4083c2e",
+                 "size":  966358
              },
     "models":  null,
     "cdn":  ""
