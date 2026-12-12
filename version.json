@@ -1,15 +1,15 @@
 {
-    "version":  "1.9.38",
-    "time":  "2026-12-12 16:28",
-    "notes":  "v1.9.38 台词识别修复终极版（主人发来 asr_worker.err(3).log 实锤）：① 日志证实那台机器还在跑 1.9.28~34 的老自愈（修复命令没有 --target/--upgrade），且老命令 pip 输出被吞——若那台机器的 pip 本身缺/坏，自愈永远静默失败；② 自愈主路径改为【直接解包 wheel】——torchaudio wheel 本质是 zip，zipfile 解到坏包真实落点并原地替换，完全不依赖 pip，pip 退为后备（PyPI 在线装是末路）；重装后清 sys.modules 缓存再验证；③ 全程日志落 _crack/logs/asr_repair.log（每个动作都有记录，修不好一眼看到卡在哪步）；④ 新增一键修复：双击 _crack\\fix_asr.bat，控制台全程可见修复过程与结果；⑤ 报错信息带运行中版本号【运行中 vX.Y.Z】，截图即知机器更没更新",
+    "version":  "1.9.39",
+    "time":  "2026-12-12 17:50",
+    "notes":  "v1.9.39 主人实测四连修 + 台词识别自愈终极版：\n① 灵感/视频反模板「分析不了」根治：云端 ASR 失败时 asr_transcribe 以前直接 return 失败结果（键是 success/message），调用方按 ok/error 读 → 本地 ASR 从不执行，UI 只显示「台词识别失败：None」。现在云端失败记下原因并回落本地，本地失败时把云端原因一并报出；同时去掉重复的第二次云端请求。\n② 反模板生成的模板「不显示前台 / 想法不搭边」：分析保存后自动设为当前模板（以前 current 还指旧模板，前台列表看着像没保存、想法也照旧骨架生成）；面板保存后立即刷新模板下拉。\n③ 视频反模板分析默认落库：面板请求补 save=true，上传通道一律保存（以前只预览不保存，关掉页面就没了）。\n④ DeepSeek 官方 key「只能扫出两个模型」：官方 /models 只回 chat/reasoner，面板补文本模型静态兜底（deepseek-chat / deepseek-reasoner / deepseek-v4-flash 等），扫码结果少也能直接选。\n⑤ 想法生成误报「建议配 DeepSeek key」：只生成 1 条时开头撞车率恒 100%，必然误报；现在条数 \u003c3 不做雷同检测。\n⑥ Kolors 出图 400（Request image size 768x1344）自动降级：旧代码只认 invalid",
     "base":  "none",
     "mirror":  "henju-upd6.app.workbuddy.host TSBHBTDCCT",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.38.zip",
-                 "sha256":  "33d20375ebec51521fb477ccb36b27ddda5ce708fbce27b0b1bd040b8b1cbccf",
-                 "size":  41921648
+                 "file":  "full_1.9.39.zip",
+                 "sha256":  "ae8116ff30d68f5806dec458b405b7f8eac2f56dcd8a758fe0713df66c9993c6",
+                 "size":  41931767
              },
     "models":  null,
-    "cdn":  ""
+    "cdn":  "size 且正则死等 Supported"
 }
