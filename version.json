@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.39",
-    "time":  "2026-12-12 17:50",
-    "notes":  "v1.9.39 主人实测四连修 + 台词识别自愈终极版：\n① 灵感/视频反模板「分析不了」根治：云端 ASR 失败时 asr_transcribe 以前直接 return 失败结果（键是 success/message），调用方按 ok/error 读 → 本地 ASR 从不执行，UI 只显示「台词识别失败：None」。现在云端失败记下原因并回落本地，本地失败时把云端原因一并报出；同时去掉重复的第二次云端请求。\n② 反模板生成的模板「不显示前台 / 想法不搭边」：分析保存后自动设为当前模板（以前 current 还指旧模板，前台列表看着像没保存、想法也照旧骨架生成）；面板保存后立即刷新模板下拉。\n③ 视频反模板分析默认落库：面板请求补 save=true，上传通道一律保存（以前只预览不保存，关掉页面就没了）。\n④ DeepSeek 官方 key「只能扫出两个模型」：官方 /models 只回 chat/reasoner，面板补文本模型静态兜底（deepseek-chat / deepseek-reasoner / deepseek-v4-flash 等），扫码结果少也能直接选。\n⑤ 想法生成误报「建议配 DeepSeek key」：只生成 1 条时开头撞车率恒 100%，必然误报；现在条数 \u003c3 不做雷同检测。\n⑥ Kolors 出图 400（Request image size 768x1344）自动降级：旧代码只认 invalid",
+    "version":  "1.9.40",
+    "time":  "2026-12-12 18:19",
+    "notes":  "v1.9.40 涨粉版模板串线 + DeepSeek 模型列表 两连修（主人实锤）：\n① 「我用的 mock 模板，生成用的本地模板」：涨粉版生成想法时前端根本没传模板 id，后端只能读 cfg.drama.template（=面板通用版的当前模板），于是想法用的是本地库模板，跟选的 mock 模板完全串了。修：前端把当前参考结构的模板 id 一并传；后端 fans 分支改为「请求显式模板 \u003e fans_ref 槽位存的参考结构」，不再读面板当前模板；mock 模板不在本地库时直接拿它自己的结构当模板用。\n② 「DeepSeek key 扫出来还是只有两个」：官方 /models 只回 deepseek-chat / deepseek-reasoner。修：list_models 拉到结果后按厂商补官方文档别名（deepseek 补 deepseek-v4-flash；另有 siliconflow / dashscope / openai 三家的常用别名），并在 note 里说明哪几个是补的。实测 2 个 → 3 个。\n③ 另修服务重启踩坑：环境里没有 pkill，之前多次杀掉重起其实没生效，跑的一直是旧进程；已改用 psutil 精确杀 + 端口占用自检。",
     "base":  "none",
     "mirror":  "henju-upd6.app.workbuddy.host TSBHBTDCCT",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.39.zip",
-                 "sha256":  "ae8116ff30d68f5806dec458b405b7f8eac2f56dcd8a758fe0713df66c9993c6",
-                 "size":  41931767
+                 "file":  "full_1.9.40.zip",
+                 "sha256":  "dc2360a9544f4965816fde89c9698d389aa41f275a65b29707c11dbda20198af",
+                 "size":  41933105
              },
     "models":  null,
     "cdn":  "size 且正则死等 Supported"
