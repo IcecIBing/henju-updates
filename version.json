@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.28",
-    "time":  "2026-12-12 14:48",
-    "notes":  "v1.9.28 别的电脑实测修复：① 台词识别自愈——torchaudio 包损坏（torchaudio.models 缺失）导致本地识别永远「模型加载崩溃」的机器，asr_worker 现在检测到症状自动用随包 wheel（torchaudio 2.6.0 CPU 版）离线重装再重试，无需人工修环境；② 反模板分析报错不再吞云端失败——「台词识别」选了云端但云端挂了/没 key 时，回落本地再失败会把两条错误一起报出来，一眼看清是哪条通道挂了；③ 灵感助手删除模板后题材排的 📚 伪标签立即消失（旧版要刷新页面才消失），删当前选中模板时同步回填「自定义剧情」",
+    "version":  "1.9.29",
+    "time":  "2026-12-12 14:53",
+    "notes":  "v1.9.29 画面结构补全：① 视频反模板分析的「画面节拍」段（抽帧/切镜/亮度突变/大动作统计）在缺 opencv 的机器上自动用随包 wheel 离线装 cv2，不再『画面分析跳过』——摔碗/泼水/推搡这类镜头事件不再只能靠台词猜；② 关键帧描述继续走云端看图通道（硅基流动 Qwen3-VL，备用 qwen-vl-max / gpt-4o-mini）；③ 附带 1.9.28 的台词识别自愈（torchaudio 损坏自动重装）与灵感助手删模板即时刷新",
     "base":  "none",
     "mirror":  "henju-upd6.app.workbuddy.host TSBHBTDCCT",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.28.zip",
-                 "sha256":  "bc9ec8d89b567d9f22739aa8a7e00f64019ce57c2fe6cf1641da22a041ae2e79",
-                 "size":  3423038
+                 "file":  "full_1.9.29.zip",
+                 "sha256":  "a179c1fa5ff948e2b5493e807d74f4b74f53d8e8f86995ea9c7726115431be00",
+                 "size":  41908999
              },
     "models":  null,
     "cdn":  ""
