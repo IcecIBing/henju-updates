@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.36",
-    "time":  "2026-12-12 15:53",
-    "notes":  "v1.9.36 台词识别自愈二修（主人截图：另一台机器还在报 torchaudio.models 缺失）：那台机器的 torchaudio 装在 _internal\\packages 这种 pip --target 式目录里，上一版自愈只会装进默认 site-packages，坏包仍排在 sys.path 前面挡住新包——自愈「成功」实为白修。现在重装前先探测坏包真实落点，--target 原地覆盖后再重试加载；探测不到才落默认位置",
+    "version":  "1.9.37",
+    "time":  "2026-12-12 16:16",
+    "notes":  "v1.9.37 台词识别自愈三修（主人截图：另一台机器 1.9.36 后仍报 torchaudio.models 缺失）：实锤 pip 对 --target 已存在的包目录会直接拒绝覆盖并要求 --upgrade 参数（本地复现：警告『Target directory already exists. Specify --upgrade』后啥也不装还退出码 0）——上一版自愈跑了个寂寞。现在带 --upgrade，且重装前先删坏包目录与 dist-info 残留双保险；pip 输出不再吞掉，落 _crack/logs/asr_repair.log，修不好也能一眼看到 pip 说了什么。本地全链路验证：预删+--upgrade 装进已存在目录后 torchaudio.models 与原崩溃行 conv_tasnet_base/hdemucs_high 导入全通",
     "base":  "none",
     "mirror":  "henju-upd6.app.workbuddy.host TSBHBTDCCT",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.36.zip",
-                 "sha256":  "ea9bfc43e32a73595816265365eec0bf4a53f21a848933d126cc6fe70f4c78a7",
-                 "size":  41919929
+                 "file":  "full_1.9.37.zip",
+                 "sha256":  "b4c1c4891e9ca75059bfe21706d27a79a87d5727d534499d1877326417b2452d",
+                 "size":  41920416
              },
     "models":  null,
     "cdn":  ""
