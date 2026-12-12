@@ -1,14 +1,14 @@
 {
-    "version":  "1.9.35",
-    "time":  "2026-12-12 15:40",
-    "notes":  "v1.9.35 图片生成两连修（主人实测）：① 报『无 key』真凶是尺寸不是 key——Kolors 拒收旧配置的 768x1344（HTTP 400），只收 1024x1024/960x1280/768x1024/720x1440/720x1280；gen_image 遇尺寸被拒自动从报错里抠出支持清单、挑长宽比最接近的档位（768x1344→720x1280）重试一次，老配置不用改；新装默认尺寸同步改 720x1280；② 获取列表只剩 1 个——硅基流动 /models 默认只返回 text 类模型，生图组现在优先带官方 type=image 参数拉全量生图清单（Kolors/FLUX/SDXL 等都在），拉不到再回落裸地址靠能力位过滤兜底；③ 报错前缀不再冤枉 key——真的没填 key 才提示去 KEY 面板，其余情况直接给真实原因",
+    "version":  "1.9.36",
+    "time":  "2026-12-12 15:53",
+    "notes":  "v1.9.36 台词识别自愈二修（主人截图：另一台机器还在报 torchaudio.models 缺失）：那台机器的 torchaudio 装在 _internal\\packages 这种 pip --target 式目录里，上一版自愈只会装进默认 site-packages，坏包仍排在 sys.path 前面挡住新包——自愈「成功」实为白修。现在重装前先探测坏包真实落点，--target 原地覆盖后再重试加载；探测不到才落默认位置",
     "base":  "none",
     "mirror":  "henju-upd6.app.workbuddy.host TSBHBTDCCT",
     "patch":  null,
     "full":  {
-                 "file":  "full_1.9.35.zip",
-                 "sha256":  "061e19081feb61e5b23f95c414abebd3e2008fbb88fd9c8d2adebb410ac1fd9c",
-                 "size":  41919544
+                 "file":  "full_1.9.36.zip",
+                 "sha256":  "ea9bfc43e32a73595816265365eec0bf4a53f21a848933d126cc6fe70f4c78a7",
+                 "size":  41919929
              },
     "models":  null,
     "cdn":  ""
